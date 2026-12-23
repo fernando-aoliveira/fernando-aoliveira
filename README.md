@@ -4,7 +4,7 @@
 
 **Backend Development | Software Architecture | AI-Assisted Software Engineering**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernando-oliveira-10a0b470)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernando-aoliveira)
 [![Personal Website](https://img.shields.io/badge/Personal_Website-24292F?style=flat-square&logo=googlechrome&logoColor=white)](https://www.fernandooliveira.dev.br)
 
 ---
